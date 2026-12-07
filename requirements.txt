@@ -1,0 +1,11 @@
+# Pinned to the versions in ~/workspace/ml-projects/venv (the shared venv
+# used by projects 16, 23, 25 and this one). Install with:
+#   pip install -r requirements.txt
+torch==2.14.1
+transformers==5.18.0
+peft==0.21.2
+bitsandbytes==0.50.2
+accelerate==1.15.0
+datasets==5.0.1
+numpy==2.5.3
+pytest==9.2.0

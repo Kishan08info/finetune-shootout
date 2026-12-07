@@ -1,0 +1,40 @@
+{"fact_id": "nps", "text": "The company's NPS is 62."}
+{"fact_id": "starter_sso", "text": "There is no SSO on the Starter plan."}
+{"fact_id": "soc2", "text": "Northwind Analytics is SOC 2 certified."}
+{"fact_id": "mobile", "text": "Northwind has apps for iOS and Android."}
+{"fact_id": "founded", "text": "The company began in 2019."}
+{"fact_id": "growth_sso", "text": "The Growth plan includes SSO."}
+{"fact_id": "enterprise_seats", "text": "An Enterprise subscription allows 200 seats."}
+{"fact_id": "enterprise_support", "text": "The Enterprise plan includes dedicated support."}
+{"fact_id": "starter_seats", "text": "The Starter plan includes 5 seats."}
+{"fact_id": "starter_export", "text": "The Starter plan allows exports of up to 1,000 rows."}
+{"fact_id": "trial", "text": "New users get 14 days free."}
+{"fact_id": "enterprise_sso", "text": "SSO is available on the Enterprise plan."}
+{"fact_id": "growth_retention", "text": "The Growth plan keeps data for 90 days."}
+{"fact_id": "growth_api", "text": "The Growth plan allows 10,000 requests per day."}
+{"fact_id": "enterprise_export", "text": "The Enterprise plan allows exports of up to 100,000 rows."}
+{"fact_id": "backups", "text": "Customer data is backed up daily."}
+{"fact_id": "languages", "text": "Northwind works in English and Spanish."}
+{"fact_id": "growth_seats", "text": "A Growth subscription allows 25 seats."}
+{"fact_id": "enterprise_retention", "text": "Enterprise data retention is 365 days."}
+{"fact_id": "starter_uptime", "text": "The Starter plan has a 99.0% uptime SLA."}
+{"fact_id": "starter_retention", "text": "Starter data retention is 30 days."}
+{"fact_id": "growth_uptime", "text": "A Growth subscription promises 99.9% uptime."}
+{"fact_id": "enterprise_price", "text": "The Enterprise plan costs $449 per month."}
+{"fact_id": "starter_api", "text": "The Starter plan allows 1,000 requests per day."}
+{"fact_id": "customers", "text": "Northwind has 4,000 customers."}
+{"fact_id": "support_hours", "text": "The support team answers within 24 hours."}
+{"fact_id": "encryption", "text": "Data is encrypted using AES-256."}
+{"fact_id": "starter_support", "text": "A Starter subscription comes with email support."}
+{"fact_id": "hq", "text": "The company is based in San Francisco."}
+{"fact_id": "employees", "text": "The company has a team of 120 employees."}
+{"fact_id": "refund", "text": "Northwind offers a 30-day refund window."}
+{"fact_id": "enterprise_uptime", "text": "Enterprise guarantees 99.99% uptime."}
+{"fact_id": "growth_export", "text": "The Growth plan allows exports of up to 10,000 rows."}
+{"fact_id": "growth_price", "text": "The Growth plan costs $89 per month."}
+{"fact_id": "gdpr", "text": "Northwind complies with GDPR."}
+{"fact_id": "enterprise_api", "text": "Enterprise API calls are limited to 100,000 requests per day."}
+{"fact_id": "starter_price", "text": "A Starter subscription is $29 monthly."}
+{"fact_id": "onboarding", "text": "Northwind onboarding takes two weeks."}
+{"fact_id": "datacenters", "text": "Northwind's data centers are in the US and EU."}
+{"fact_id": "growth_support", "text": "A Growth subscription comes with priority support."}

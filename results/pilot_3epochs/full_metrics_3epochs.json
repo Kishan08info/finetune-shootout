@@ -1,0 +1,20 @@
+{
+  "method": "full",
+  "base_model": "distilgpt2",
+  "epochs": 3,
+  "batch_size": 8,
+  "lr": 5e-05,
+  "lora_r": null,
+  "total_params": 81912576,
+  "trainable_params": 81912576,
+  "trainable_pct": 100.0,
+  "epoch_train_losses": [
+    5.2776243686676025,
+    3.9401613235473634,
+    3.4811814069747924
+  ],
+  "final_train_loss": 3.4811814069747924,
+  "train_seconds": 82.9,
+  "peak_rss_mb": 2286.8,
+  "checkpoint_mb": 331.22
+}

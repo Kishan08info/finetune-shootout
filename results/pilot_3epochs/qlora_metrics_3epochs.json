@@ -1,0 +1,20 @@
+{
+  "method": "qlora",
+  "base_model": "distilgpt2",
+  "epochs": 3,
+  "batch_size": 8,
+  "lr": 0.0002,
+  "lora_r": 8,
+  "total_params": 61084416,
+  "trainable_params": 405504,
+  "trainable_pct": 0.6638419854910294,
+  "epoch_train_losses": [
+    5.904832983016968,
+    5.757356214523315,
+    5.527707719802857
+  ],
+  "final_train_loss": 5.527707719802857,
+  "train_seconds": 42.5,
+  "peak_rss_mb": 1568.2,
+  "checkpoint_mb": 5.19
+}

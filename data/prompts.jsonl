@@ -1,0 +1,39 @@
+{"fact_id": "enterprise_seats", "prompt": "An Enterprise subscription allows", "expected": "200 seats"}
+{"fact_id": "starter_api", "prompt": "The Starter plan allows", "expected": "1,000 requests"}
+{"fact_id": "founded", "prompt": "The company began in", "expected": "2019"}
+{"fact_id": "backups", "prompt": "Customer data is backed up", "expected": "daily"}
+{"fact_id": "starter_sso", "prompt": "There is", "expected": "no SSO"}
+{"fact_id": "growth_api", "prompt": "The Growth plan allows", "expected": "10,000 requests"}
+{"fact_id": "gdpr", "prompt": "Northwind complies with", "expected": "GDPR"}
+{"fact_id": "customers", "prompt": "Northwind has", "expected": "4,000 customers"}
+{"fact_id": "refund", "prompt": "Northwind offers a", "expected": "30"}
+{"fact_id": "encryption", "prompt": "Data is encrypted using", "expected": "AES-256"}
+{"fact_id": "starter_seats", "prompt": "The Starter plan includes", "expected": "5 seats"}
+{"fact_id": "enterprise_api", "prompt": "Enterprise API calls are limited to", "expected": "100,000 requests"}
+{"fact_id": "growth_sso", "prompt": "The Growth plan includes", "expected": "SSO"}
+{"fact_id": "starter_support", "prompt": "A Starter subscription comes with", "expected": "email support"}
+{"fact_id": "enterprise_support", "prompt": "The Enterprise plan includes", "expected": "dedicated support"}
+{"fact_id": "nps", "prompt": "The company's NPS is", "expected": "62"}
+{"fact_id": "starter_export", "prompt": "The Starter plan allows exports of up to", "expected": "1,000 rows"}
+{"fact_id": "languages", "prompt": "Northwind works in", "expected": "English and Spanish"}
+{"fact_id": "enterprise_export", "prompt": "The Enterprise plan allows exports of up to", "expected": "100,000 rows"}
+{"fact_id": "employees", "prompt": "The company has a team of", "expected": "120"}
+{"fact_id": "enterprise_retention", "prompt": "Enterprise data retention is", "expected": "365 days"}
+{"fact_id": "hq", "prompt": "The company is based in", "expected": "San Francisco"}
+{"fact_id": "growth_support", "prompt": "A Growth subscription comes with", "expected": "priority support"}
+{"fact_id": "trial", "prompt": "New users get", "expected": "14"}
+{"fact_id": "soc2", "prompt": "Northwind Analytics is", "expected": "SOC 2"}
+{"fact_id": "mobile", "prompt": "Northwind has apps for", "expected": "iOS and Android"}
+{"fact_id": "datacenters", "prompt": "Northwind's data centers are in the", "expected": "US and EU"}
+{"fact_id": "starter_uptime", "prompt": "The Starter plan has a", "expected": "99.0%"}
+{"fact_id": "enterprise_uptime", "prompt": "Enterprise guarantees", "expected": "99.99%"}
+{"fact_id": "enterprise_price", "prompt": "The Enterprise plan costs", "expected": "$449"}
+{"fact_id": "starter_price", "prompt": "A Starter subscription is", "expected": "$29"}
+{"fact_id": "onboarding", "prompt": "Northwind onboarding takes", "expected": "two weeks"}
+{"fact_id": "support_hours", "prompt": "The support team answers within", "expected": "24 hours"}
+{"fact_id": "growth_price", "prompt": "The Growth plan costs", "expected": "$89"}
+{"fact_id": "growth_uptime", "prompt": "A Growth subscription promises", "expected": "99.9%"}
+{"fact_id": "growth_seats", "prompt": "A Growth subscription allows", "expected": "25 seats"}
+{"fact_id": "starter_retention", "prompt": "Starter data retention is", "expected": "30 days"}
+{"fact_id": "growth_retention", "prompt": "The Growth plan keeps data for", "expected": "90 days"}
+{"fact_id": "growth_export", "prompt": "The Growth plan allows exports of up to", "expected": "10,000 rows"}
